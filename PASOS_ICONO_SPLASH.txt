@@ -1,0 +1,47 @@
+# 🎨 PASO A PASO: Agregar Icono y Splash
+
+## ✅ Ya está preparado, solo falta que pongas tus imágenes
+
+### 📍 PASO 1: Coloca tus dos imágenes aquí:
+
+```
+📂 assets/
+   📂 icon/
+      🖼️ app_icon.png      ← PEGA TU ICONO AQUÍ (1024x1024px)
+   
+   📂 splash/
+      🖼️ splash_icon.png   ← PEGA TU SPLASH AQUÍ (1242x2688px o 1080x1920px)
+```
+
+---
+
+### 🚀 PASO 2: Ejecuta estos comandos en PowerShell:
+
+```powershell
+# 1. Generar el icono de la app
+flutter pub run flutter_launcher_icons
+
+# 2. Generar el splash screen
+flutter pub run flutter_native_splash:create
+
+# 3. Probar la app
+flutter run
+```
+
+---
+
+### 🎨 OPCIONAL: Cambiar color del splash
+
+Edita `pubspec.yaml` línea ~118 y cambia:
+```yaml
+color: "#1a1a1a"  # Cambia este color hex
+```
+
+Luego vuelve a ejecutar:
+```powershell
+flutter pub run flutter_native_splash:create
+```
+
+---
+
+**📄 Instrucciones completas:** Abre `INSTRUCCIONES_ICONO_SPLASH.md`
